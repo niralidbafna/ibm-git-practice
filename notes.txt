@@ -3,3 +3,4 @@ Learning Git step by step
 Change made on master
 Change made on feature branch
 Master branch version
+This change was made directly on GitHub by another developer.
